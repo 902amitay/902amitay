@@ -1,6 +1,6 @@
 # Hi, I'm Amitay Manzur 👋
 
-Full Stack Developer based in Hadera, Israel. I work mainly with **C# / .NET** on the backend and **React** on the frontend,
+Full Stack Developer. I work mainly with **C# / .NET** on the backend and **React** on the frontend,
 with a focus on data-driven, real-time systems.
 
 B.Sc. in Computer Science, Ruppin Academic Center.
