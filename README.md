@@ -5,7 +5,7 @@ with a focus on data-driven, real-time systems.
 
 B.Sc. in Computer Science, Ruppin Academic Center.
 
-## ⭐ Featured project
+## ⭐ Featured projects
 
 ### [ShopFloor QC](https://github.com/902amitay/shopfloor-qc)
 
@@ -18,6 +18,15 @@ serves a React dashboard.
 
 Contributions are welcome. See the
 [good first issues](https://github.com/902amitay/shopfloor-qc/labels/good%20first%20issue).
+
+### [OrderFlow](https://github.com/902amitay/orderflow)
+
+Reliable order entry in .NET: an ASP.NET Core API accepts orders and cancellations with an `Idempotency-Key`, the order
+change and its event are committed together in PostgreSQL (transactional outbox), a relay publishes the events to
+RabbitMQ, and a consumer keeps a net position per account and instrument.
+
+[![CI](https://github.com/902amitay/orderflow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/902amitay/orderflow/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/902amitay/orderflow/blob/main/LICENSE)
 
 ## 🛠 Tech stack
 
